@@ -15,15 +15,19 @@ export function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50)
 
-      // Update active section based on scroll position
-      const sections = navItems.map((item) => item.href.replace("#", ""))
+      const sections = navItems.map((item) =>
+        item.href.replace("#", "")
+      )
+
       const scrollPosition = window.scrollY + 100
 
       for (const section of sections) {
         const element = document.getElementById(section)
+
         if (element) {
           const offsetTop = element.offsetTop
           const offsetHeight = element.offsetHeight
+
           if (
             scrollPosition >= offsetTop &&
             scrollPosition < offsetTop + offsetHeight
@@ -36,6 +40,7 @@ export function Navbar() {
     }
 
     window.addEventListener("scroll", handleScroll)
+
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
@@ -52,13 +57,15 @@ export function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-16">
+
+          {/* Logo */}
           <motion.a
             href="#"
             className="flex items-center gap-2 text-lg font-bold text-foreground"
             whileHover={{ scale: 1.05 }}
           >
             <Terminal className="w-5 h-5 text-primary" />
-            <span className="text-primary">Dev</span>
+            <span className="text-primary">Sindhu.dev</span>
           </motion.a>
 
           {/* Desktop Navigation */}
@@ -68,7 +75,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200",
+                  "px-4 py-2 text-sm font-medium rounded-lg transition-all duration-300",
                   activeSection === item.href.replace("#", "")
                     ? "text-primary bg-primary/10"
                     : "text-muted-foreground hover:text-foreground hover:bg-muted"
@@ -77,10 +84,12 @@ export function Navbar() {
                 {item.label}
               </a>
             ))}
+
+            {/* Resume Button */}
             <a
               href="/resume.pdf"
-              target="_blank"
-              className="ml-4 flex items-center gap-2 px-4 py-2 text-sm font-medium text-primary-foreground bg-primary rounded-lg hover:bg-primary/90 transition-colors glow-primary-hover"
+              download
+              className="ml-4 flex items-center gap-2 px-5 py-2 rounded-lg text-sm font-semibold bg-primary text-black hover:scale-105 hover:shadow-[0_0_25px_rgba(255,0,0,0.5)] transition-all duration-300"
             >
               <Download className="w-4 h-4" />
               Resume
@@ -92,7 +101,11 @@ export function Navbar() {
             className="md:hidden p-2 text-foreground"
             onClick={() => setIsOpen(!isOpen)}
           >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isOpen ? (
+              <X className="w-6 h-6" />
+            ) : (
+              <Menu className="w-6 h-6" />
+            )}
           </button>
         </div>
       </div>
@@ -106,12 +119,13 @@ export function Navbar() {
           className="md:hidden bg-background/95 backdrop-blur-lg border-b border-border"
         >
           <div className="px-4 py-4 space-y-2">
+
             {navItems.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "block px-4 py-2 text-sm font-medium rounded-lg transition-colors",
+                  "block px-4 py-2 text-sm font-medium rounded-lg transition-all duration-300",
                   activeSection === item.href.replace("#", "")
                     ? "text-primary bg-primary/10"
                     : "text-muted-foreground hover:text-foreground hover:bg-muted"
@@ -121,14 +135,18 @@ export function Navbar() {
                 {item.label}
               </a>
             ))}
+
+            {/* Mobile Resume Button */}
             <a
               href="/resume.pdf"
-              target="_blank"
-              className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-primary-foreground bg-primary rounded-lg"
+              download
+              className="flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-black bg-primary rounded-lg hover:scale-105 transition-all duration-300"
+              onClick={() => setIsOpen(false)}
             >
               <Download className="w-4 h-4" />
-              Resume
+              Download Resume
             </a>
+
           </div>
         </motion.div>
       )}
