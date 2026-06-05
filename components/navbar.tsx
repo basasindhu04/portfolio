@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
-import { Menu, X, Download, Terminal } from "lucide-react"
+import { Menu, X, Terminal } from "lucide-react"
 import { navItems } from "@/lib/data"
 import { cn } from "@/lib/utils"
 
@@ -85,15 +85,7 @@ export function Navbar() {
               </a>
             ))}
 
-            {/* Resume Button */}
-            <a
-              href="/resume.pdf"
-              download
-              className="ml-4 flex items-center gap-2 px-5 py-2 rounded-lg text-sm font-semibold bg-primary text-black hover:scale-105 hover:shadow-[0_0_25px_rgba(255,0,0,0.5)] transition-all duration-300"
-            >
-              <Download className="w-4 h-4" />
-              Resume
-            </a>
+
           </div>
 
           {/* Mobile Menu Button */}
@@ -136,16 +128,7 @@ export function Navbar() {
               </a>
             ))}
 
-            {/* Mobile Resume Button */}
-            <a
-              href="/resume.pdf"
-              download
-              className="flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-black bg-primary rounded-lg hover:scale-105 transition-all duration-300"
-              onClick={() => setIsOpen(false)}
-            >
-              <Download className="w-4 h-4" />
-              Download Resume
-            </a>
+
 
           </div>
         </motion.div>

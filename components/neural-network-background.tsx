@@ -44,14 +44,14 @@ export function NeuralNetworkBackground() {
           number: {
             density: {
               enable: true,
-              area: 400,
+              area: 600,
             },
-            value: 180,
+            value: 120,
           },
           opacity: {
             value: {
-              min: 0.5,
-              max: 1,
+              min: 0.1,
+              max: 0.35,
             },
           },
           shape: {
@@ -59,16 +59,16 @@ export function NeuralNetworkBackground() {
           },
           size: {
             value: {
-              min: 2,
-              max: 4,
+              min: 1.5,
+              max: 3,
             },
           },
           links: {
             color: '#EF4444',
-            distance: 180,
+            distance: 140,
             enable: true,
-            opacity: 0.5,
-            width: 1.5,
+            opacity: 0.2,
+            width: 1,
           },
         },
         detectRetina: true,

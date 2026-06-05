@@ -1,17 +1,20 @@
 export const personalInfo = {
   name: "Basa Sindhu Latha",
-  title: "Software Developer",
+  title: "Software Engineer",
+  role: "Backend Developer & Systems Engineer",
   email: "basasindhu04@gmail.com",
   github: "https://github.com/basasindhu04/",
   linkedin: "https://www.linkedin.com/in/sindhulatha-basa/",
   leetcode: "https://leetcode.com/u/Sindhu_04/",
   codechef: "https://www.codechef.com/users/basasindhu_04",
+  description: "CSE student passionate about Java, Data Structures & Algorithms, and backend development. I enjoy building scalable applications, solving complex problems, and continuously learning modern technologies.",
+  heroTechStack: ["Java", "Spring Boot", "MySQL", "React", "Node.js", "MongoDB", "DSA"],
 }
 
 export const typingTexts = [
-  "Software Developer",
-  "Backend Engineer",
-  "Distributed Systems Builder",
+  "Software Engineer",
+  "Backend Developer",
+  "DSA & Java Programmer",
   "Problem Solver",
 ]
 
