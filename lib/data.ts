@@ -1,4 +1,17 @@
-export const personalInfo = {
+export interface PersonalInfo {
+  name: string
+  title: string
+  role: string
+  email: string
+  github: string
+  linkedin: string
+  leetcode: string
+  codechef: string
+  description: string
+  heroTechStack: string[]
+}
+
+export const personalInfo: PersonalInfo = {
   name: "Basa Sindhu Latha",
   title: "Software Engineer",
   role: "Backend Developer & Systems Engineer",

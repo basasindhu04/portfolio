@@ -6,12 +6,7 @@ import { motion, AnimatePresence } from "framer-motion"
 const GREETINGS = [
   "Hello",       // English
   "नमस्ते",       // Hindi
-  "నమస్కారం",    // Telugu
-  "Hola",        // Spanish
-  "Bonjour",     // French
-  "こんにちは",   // Japanese
-  "안녕하세요",    // Korean
-  "Welcome"      // Final
+  "నమస్కారం"    // Telugu
 ]
 
 interface LoaderAnimationProps {

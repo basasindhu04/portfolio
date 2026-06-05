@@ -3,7 +3,7 @@
 import { motion } from "framer-motion"
 import { TypeAnimation } from "react-type-animation"
 import { ArrowDown, Github, Linkedin, Mail, Download, Code } from "lucide-react"
-import { personalInfo, typingTexts } from "@/lib/data"
+import { personalInfo, typingTexts } from "../lib/data"
 import { NeuralNetworkBackground } from "./neural-network-background"
 
 export function HeroSection() {
@@ -182,11 +182,7 @@ export function HeroSection() {
               {/* Outer glow background */}
               <div className="absolute w-[260px] h-[260px] sm:w-[320px] sm:h-[320px] lg:w-[400px] lg:h-[400px] bg-primary/10 rounded-full blur-[80px] pointer-events-none" />
               
-              {/* Decorative accent frames */}
-              <div className="absolute inset-0 border border-primary/20 rounded-3xl rotate-6 scale-95 pointer-events-none" />
-              <div className="absolute inset-0 border border-dashed border-primary/10 rounded-3xl -rotate-3 scale-100 pointer-events-none" />
-
-              <div className="relative z-10 p-2.5 bg-gradient-to-b from-primary/20 to-transparent rounded-3xl border border-primary/30 shadow-2xl backdrop-blur-sm overflow-hidden max-w-[280px] sm:max-w-[340px] lg:max-w-[390px]">
+              <div className="relative z-10 max-w-[280px] sm:max-w-[340px] lg:max-w-[390px]">
                 <img
                   src="/profile.png"
                   alt="Basa Sindhu Latha"

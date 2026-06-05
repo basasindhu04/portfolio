@@ -44,7 +44,8 @@ export function NeuralNetworkBackground() {
           number: {
             density: {
               enable: true,
-              area: 600,
+              width: 800,
+              height: 800,
             },
             value: 120,
           },
