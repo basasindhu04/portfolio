@@ -25,7 +25,7 @@ const highlights = [
   {
     icon: Code2,
     title: "Problem Solving",
-    description: "500+ DSA problems solved",
+    description: "580+ DSA problems solved",
   },
 ]
 

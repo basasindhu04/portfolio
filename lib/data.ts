@@ -293,9 +293,9 @@ export const education = [
 ]
 
 export const achievements = [
-  { label: "DSA Problems Solved", value: 500, suffix: "+" },
+  { label: "DSA Problems Solved", value: 580, suffix: "+" },
   { label: "Projects Completed", value: 25, suffix: "+" },
-  { label: "GitHub Contributions", value: 1000, suffix: "+" },
+  { label: "GitHub Contributions", value: 450, suffix: "+" },
   { label: "Internships", value: 2, suffix: "" },
 ]
 
