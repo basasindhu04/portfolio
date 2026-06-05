@@ -26,25 +26,25 @@ export function ContactSection() {
       icon: Github,
       label: "GitHub",
       href: personalInfo.github,
-      username: "@basasindhu",
+      username: "@basasindhu04",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
       href: personalInfo.linkedin,
-      username: "Basa Sindhu Latha",
+      username: "sindhulatha-basa",
     },
     {
       icon: ExternalLink,
       label: "LeetCode",
       href: personalInfo.leetcode,
-      username: "basasindhu",
+      username: "Sindhu_04",
     },
     {
       icon: ExternalLink,
       label: "CodeChef",
       href: personalInfo.codechef,
-      username: "basasindhu",
+      username: "basasindhu_04",
     },
   ]
 

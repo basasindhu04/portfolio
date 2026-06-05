@@ -1,11 +1,11 @@
 export const personalInfo = {
   name: "Basa Sindhu Latha",
   title: "Software Developer",
-  email: "basasindhu04@gmail.com",
-  github: "https://github.com/basasindhu",
-  linkedin: "https://linkedin.com/in/basasindhu",
-  leetcode: "https://leetcode.com/basasindhu",
-  codechef: "https://codechef.com/users/basasindhu",
+  email: "your.email@example.com",
+  github: "https://github.com/basasindhu04/",
+  linkedin: "https://www.linkedin.com/in/sindhulatha-basa/",
+  leetcode: "https://leetcode.com/u/Sindhu_04/",
+  codechef: "https://www.codechef.com/users/basasindhu_04",
 }
 
 export const typingTexts = [
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     impact: "Handles 1000+ concurrent requests with 30% failure reduction",
     techStack: ["Node.js", "Redis", "Docker", "TypeScript"],
     tags: ["Distributed Systems", "High Availability", "Caching"],
-    github: "https://github.com/basasindhu/api-gateway",
+    github: "https://github.com/basasindhu04/api-gateway",
     demo: "https://api-gateway-demo.vercel.app",
     category: "featured",
     featured: true,
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     impact: "Supports 10+ organizations with isolated data",
     techStack: ["Next.js", "PostgreSQL", "Prisma", "Redis"],
     tags: ["Multi-Tenancy", "RBAC", "Enterprise"],
-    github: "https://github.com/basasindhu/saas-platform",
+    github: "https://github.com/basasindhu04/saas-platform",
     category: "featured",
     featured: true,
   },
@@ -71,7 +71,7 @@ export const projects: Project[] = [
     impact: "Processes transactions with 99.9% uptime",
     techStack: ["Node.js", "Stripe", "PostgreSQL", "Redis"],
     tags: ["Fintech", "Security", "Real-Time"],
-    github: "https://github.com/basasindhu/payment-gateway",
+    github: "https://github.com/basasindhu04/payment-gateway",
     category: "featured",
     featured: true,
   },
@@ -82,7 +82,7 @@ export const projects: Project[] = [
     impact: "Delivers millions of notifications with guaranteed delivery",
     techStack: ["AWS SNS", "AWS SQS", "Lambda", "DynamoDB"],
     tags: ["Event-Driven", "AWS", "Scalable"],
-    github: "https://github.com/basasindhu/notification-service",
+    github: "https://github.com/basasindhu04/notification-service",
     category: "featured",
     featured: true,
   },
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     impact: "Sub-millisecond ranking updates for 1M+ users",
     techStack: ["Redis", "Node.js", "WebSocket"],
     tags: ["Real-Time", "Gaming", "Performance"],
-    github: "https://github.com/basasindhu/redis-leaderboard",
+    github: "https://github.com/basasindhu04/redis-leaderboard",
     category: "systems",
   },
   {
@@ -104,7 +104,7 @@ export const projects: Project[] = [
     impact: "Exports 100K+ records without blocking",
     techStack: ["Bull Queue", "Redis", "Node.js", "S3"],
     tags: ["Async Processing", "Queues", "Data"],
-    github: "https://github.com/basasindhu/data-export",
+    github: "https://github.com/basasindhu04/data-export",
     category: "systems",
   },
   {
@@ -114,7 +114,7 @@ export const projects: Project[] = [
     impact: "Supports 50+ concurrent editors",
     techStack: ["WebSocket", "CRDT", "React", "Node.js"],
     tags: ["Real-Time", "Collaboration", "CRDT"],
-    github: "https://github.com/basasindhu/spreadsheet",
+    github: "https://github.com/basasindhu04/spreadsheet",
     category: "systems",
   },
   // AI Projects
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     impact: "40% cost reduction with maintained quality",
     techStack: ["Python", "FastAPI", "OpenAI", "Claude"],
     tags: ["LLM", "AI", "Optimization"],
-    github: "https://github.com/basasindhu/prompt-router",
+    github: "https://github.com/basasindhu04/prompt-router",
     category: "ai",
   },
   {
@@ -135,7 +135,7 @@ export const projects: Project[] = [
     impact: "2x higher completion rates",
     techStack: ["React", "OpenAI", "Node.js", "MongoDB"],
     tags: ["LLM", "UX", "Conversational AI"],
-    github: "https://github.com/basasindhu/conv-forms",
+    github: "https://github.com/basasindhu04/conv-forms",
     category: "ai",
   },
   {
@@ -145,7 +145,7 @@ export const projects: Project[] = [
     impact: "Zero data leaves user's machine",
     techStack: ["Ollama", "LangChain", "React", "Python"],
     tags: ["Privacy", "Local LLM", "RAG"],
-    github: "https://github.com/basasindhu/ollama-chat",
+    github: "https://github.com/basasindhu04/ollama-chat",
     category: "ai",
   },
   {
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     impact: "95% accurate answers from documents",
     techStack: ["Pinecone", "OpenAI", "FastAPI", "React"],
     tags: ["RAG", "Vector DB", "Semantic Search"],
-    github: "https://github.com/basasindhu/doc-qa",
+    github: "https://github.com/basasindhu04/doc-qa",
     category: "ai",
   },
   // Full Stack
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     impact: "Powers technical documentation for 5+ projects",
     techStack: ["Next.js", "MDX", "Algolia", "Tailwind"],
     tags: ["Documentation", "MDX", "Search"],
-    github: "https://github.com/basasindhu/docs-site",
+    github: "https://github.com/basasindhu04/docs-site",
     demo: "https://docs-demo.vercel.app",
     category: "fullstack",
   },
@@ -177,7 +177,7 @@ export const projects: Project[] = [
     impact: "Used by 100+ teams for brainstorming",
     techStack: ["React", "Canvas API", "Socket.io", "Redis"],
     tags: ["Real-Time", "Canvas", "Collaboration"],
-    github: "https://github.com/basasindhu/whiteboard",
+    github: "https://github.com/basasindhu04/whiteboard",
     demo: "https://whiteboard-demo.vercel.app",
     category: "fullstack",
   },
@@ -189,7 +189,7 @@ export const projects: Project[] = [
     impact: "$100K+ TVL in testnet",
     techStack: ["Solidity", "Hardhat", "React", "ethers.js"],
     tags: ["DeFi", "AMM", "Smart Contracts"],
-    github: "https://github.com/basasindhu/dex-amm",
+    github: "https://github.com/basasindhu04/dex-amm",
     category: "web3",
   },
   {
@@ -199,7 +199,7 @@ export const projects: Project[] = [
     impact: "Launched 5+ NFT collections",
     techStack: ["Solidity", "IPFS", "React", "Next.js"],
     tags: ["NFT", "Web3", "Marketplace"],
-    github: "https://github.com/basasindhu/nft-launchpad",
+    github: "https://github.com/basasindhu04/nft-launchpad",
     category: "web3",
   },
   {
@@ -209,7 +209,7 @@ export const projects: Project[] = [
     impact: "Governs 500+ token holders",
     techStack: ["Solidity", "OpenZeppelin", "The Graph", "React"],
     tags: ["DAO", "Governance", "Voting"],
-    github: "https://github.com/basasindhu/dao-governance",
+    github: "https://github.com/basasindhu04/dao-governance",
     category: "web3",
   },
   // Other
@@ -220,7 +220,7 @@ export const projects: Project[] = [
     impact: "Parses 1GB files in under 10 seconds",
     techStack: ["Rust", "Node.js", "WASM"],
     tags: ["Performance", "Parser", "CLI"],
-    github: "https://github.com/basasindhu/csv-parser",
+    github: "https://github.com/basasindhu04/csv-parser",
     category: "other",
   },
   {
@@ -230,7 +230,7 @@ export const projects: Project[] = [
     impact: "10x faster analytical queries",
     techStack: ["C++", "Python", "Arrow"],
     tags: ["Data Engineering", "Storage", "Analytics"],
-    github: "https://github.com/basasindhu/columnar-format",
+    github: "https://github.com/basasindhu04/columnar-format",
     category: "other",
   },
 ]

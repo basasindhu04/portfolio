@@ -10,24 +10,24 @@ export function HeroSection() {
   const typeSequence = typingTexts.flatMap((text) => [text, 2000])
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center lg:items-end justify-center overflow-hidden">
       
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <NeuralNetworkBackground />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:pt-28 lg:pb-0 w-full">
         
         {/* Main Grid */}
-        <div className="grid lg:grid-cols-2 gap-6 items-center">
+        <div className="grid lg:grid-cols-2 gap-6 items-center lg:items-end">
 
           {/* LEFT SIDE */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center lg:text-left"
+            className="text-center lg:text-left lg:pb-24"
           >
 
             {/* Badge */}
@@ -128,13 +128,9 @@ export function HeroSection() {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="flex justify-center lg:justify-end"
+            className="flex justify-center lg:justify-end lg:items-end"
           >
             <div className="relative flex items-end justify-center">
-
-              {/* Red Glow */}
-              <div className="absolute w-[380px] h-[380px] bg-red-600/20 blur-3xl rounded-full"></div>
-
               {/* IMAGE */}
               <img
                 src="/profile.png"
@@ -145,7 +141,6 @@ export function HeroSection() {
                   lg:w-[420px]
                   h-auto
                   object-contain
-                  drop-shadow-[0_0_45px_rgba(255,0,0,0.45)]
                 "
               />
             </div>
