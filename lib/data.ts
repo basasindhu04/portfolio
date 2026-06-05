@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Basa Sindhu Latha",
   title: "Software Developer",
-  email: "your.email@example.com",
+  email: "basasindhu04@gmail.com",
   github: "https://github.com/basasindhu04/",
   linkedin: "https://www.linkedin.com/in/sindhulatha-basa/",
   leetcode: "https://leetcode.com/u/Sindhu_04/",
@@ -274,19 +274,19 @@ export const experience = [
 export const education = [
   {
     degree: "B.Tech in Computer Science",
-    institution: "University Name",
+    institution: "Aditya University",
     period: "2024 - Present",
-    grade: "CGPA: 8.9",
+    grade: "CGPA: 8.90",
   },
   {
     degree: "Diploma in Computer Science",
-    institution: "Polytechnic College",
+    institution: "International School of Technology and Sciences",
     period: "2021 - 2024",
     grade: "90.92%",
   },
   {
     degree: "High School",
-    institution: "School Name",
+    institution: "A.M.G. Residential High School",
     period: "2021",
     grade: "100%",
   },
